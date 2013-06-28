@@ -1,0 +1,1 @@
+You can see exactly what the clients (screens) show by going to http://client.osmo.icserver.caux.iofc.org. There as a technology called "SSE" used to push information about the image to display to the clients, which is not supported in some non-modern browsers. To see it, you should use a modern browser (the latest stable versions of Chrome or Firefox should work).
