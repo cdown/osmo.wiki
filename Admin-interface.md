@@ -3,8 +3,16 @@ The admin interface is accessible at http://admin.osmo.icserver.caux.iofc.org. U
 ## Adding a new item
 
 - Firstly, select "new item" on the admin homepage.
+- In the page that appears, select a file on your computer (any image format should work), and enter the following information:
+  - The start time (when this image will become part of the rotation to display on the screens)
+  - The end time (when the image will stop being part of the rotation)
+  - The duration (how long this image should display for in a single rotation)
+  - The rank (The larger this number, the later the image will appear in the rotation. If you want two images to always appear next to each other, give them unique, adjacent rank numbers).
 
-![New item button](http://i.imgur.com/53KH0sr.png)
+## Deleting an item
+On the admin homepage, click the "x" to the right of the item description.
+
+![Delete button](http://i.imgur.com/tNMLOEE.png)
 
 ## Limitations
 
