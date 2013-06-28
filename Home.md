@@ -1,1 +1,8 @@
-Welcome to the osmo wiki!
+## Installation
+- [[Basic setup]]
+- [[Running tests]]
+- [[Apache setup]]
+
+## Usage
+- [[Client]]
+- [[Admin interface]]
