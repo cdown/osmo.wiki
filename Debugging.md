@@ -50,3 +50,7 @@ If you don't see anything, check the configs, and if they look okay, try restart
 ### Failing that
 
 If you got here and it's still not working, you have probably found a bug and should contact me.
+
+## Admin interface gives 500 on image upload
+
+The permissions on your media dir are probably wrong. They need to be accessible to the user that your web server is running as (or your WSGI server).
