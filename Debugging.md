@@ -1,4 +1,4 @@
-## No items appear on screen
+## No items appear on screen, or an image is stuck on the screen
 
 ### Is the populator running?
 
@@ -30,3 +30,15 @@ If the latter is true, you won't see anything marked "active" in the admin inter
     [(u'IofC_Swiss_5.png', 15.0), (u'Tuesday_Workshops_En.png', 20.0)]
     
 If you get back `[]`, there's nothing active.
+
+### Is the client app running?
+
+If an image gets stuck and never disappears, or you can't connect at all, maybe the client app isn't running for some reason. You should see something like this:
+
+    icserver$ curl -sH 'Host: client.osmo.icserver.caux.iofc.org' localhost/stream
+    data: 1
+
+    data: IofC_Swiss_5.png
+    ^C
+
+If you don't see anything, check the configs, and if they look okay, try restarting apache2.
