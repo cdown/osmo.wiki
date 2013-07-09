@@ -1,4 +1,4 @@
-## No items appear on screen, or an image is stuck on the screen
+## No items appear/an image is stuck on screen
 
 ### Is the populator running?
 
