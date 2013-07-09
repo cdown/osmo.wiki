@@ -1,5 +1,9 @@
 ## No images appear/an image is stuck on screen
 
+### Does the client have a working network connection?
+
+If a client has a transient network problem, it should reconnect, but it's possible the client has just totally lost network access altogether. Try pinging it, whatever.
+
 ### Is the populator running?
 
     icserver$ redis-cli subscribe osmo
@@ -19,10 +23,6 @@ If you don't see anything, there are two possibilities:
 
 - the publisher isn't running (start it with `service osmo-publisher start`), or
 - you have no items to display right now.
-
-### Does the client have a working network connection?
-
-If a client has a transient network problem, it should reconnect, but it's possible the client has just totally lost network access altogether. Try pinging it, whatever.
 
 ### Are there items that should be active?
 
