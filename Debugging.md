@@ -42,3 +42,10 @@ If an image gets stuck and never disappears, or you can't connect at all, maybe 
     ^C
 
 If you don't see anything, check the configs, and if they look okay, try restarting apache2.
+
+
+### Does the client still have a network connection
+
+If a client has a transient network problem, it should reconnect, but it's possible the client has just totally lost network access altogether. Try pinging it, whatever.
+
+If you got here and it's still not working, you have probably found a bug and should contact me.
