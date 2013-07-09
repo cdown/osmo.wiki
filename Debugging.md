@@ -17,7 +17,7 @@
 
 If you don't see anything, there are two possibilities:
 
-- the publisher isn't running, or
+- the publisher isn't running (start it with `service osmo-publisher start`), or
 - you have no items to display right now.
 
 ### Are there items that should be active?
