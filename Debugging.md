@@ -20,6 +20,8 @@ If you don't see anything, there are two possibilities:
 - the publisher isn't running, or
 - you have no items to display right now.
 
+### Are there items that should be active?
+
 If the latter is true, you won't see anything marked "active" in the admin interface. Or, you can do something like this:
 
     icserver$ cd /srv/osmo/code
