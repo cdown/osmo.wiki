@@ -20,6 +20,10 @@ If you don't see anything, there are two possibilities:
 - the publisher isn't running (start it with `service osmo-publisher start`), or
 - you have no items to display right now.
 
+### Does the client have a working network connection?
+
+If a client has a transient network problem, it should reconnect, but it's possible the client has just totally lost network access altogether. Try pinging it, whatever.
+
 ### Are there items that should be active?
 
 If the latter is true, you won't see anything marked "active" in the admin interface. Or, you can do something like this:
@@ -43,9 +47,6 @@ If an image gets stuck and never disappears, or you can't connect at all, maybe 
 
 If you don't see anything, check the configs, and if they look okay, try restarting apache2.
 
-
-### Does the client have a working network connection?
-
-If a client has a transient network problem, it should reconnect, but it's possible the client has just totally lost network access altogether. Try pinging it, whatever.
+### Failing that
 
 If you got here and it's still not working, you have probably found a bug and should contact me.
