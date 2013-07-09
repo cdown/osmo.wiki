@@ -6,3 +6,4 @@
 ## Usage
 - [[Client]]
 - [[Admin interface]]
+- [[Debugging]]
