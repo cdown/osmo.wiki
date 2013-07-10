@@ -19,18 +19,9 @@ If a client has a transient network problem, it should reconnect, but it's possi
     3) "__empty__"
     ^C
 
-If you don't see anything, the publisher isn't running (start it with `service osmo-publisher start`).
+If you just see "__empty__", there's nothing in the queue.
 
-### Are there items that should be active?
-
-You can see items marked "active" in the admin interface. Or, you can do something like this:
-
-    icserver$ cd /srv/osmo/code
-    icserver$ . ../venv/bin/activate
-    icserver$ python -c 'from osmo.db import Database;print(Database().get_state())'
-    [(u'IofC_Swiss_5.png', 15.0), (u'Tuesday_Workshops_En.png', 20.0)]
-    
-If you get back `[]`, there's nothing active.
+If you don't see anything at all after the subscription acknowledgement, the publisher isn't running (start it with `service osmo-publisher start`).
 
 ### Is the client app running?
 
