@@ -6,9 +6,8 @@
 
 Make a virtualenv for osmo:
 
-`cd /srv/osmo
-virtualenv --no-site-packages venv
-. venv/bin/activate
-pip install redis
-pip install flask
-`
+> cd /srv/osmo
+> virtualenv --no-site-packages venv
+> . venv/bin/activate
+> pip install redis
+> pip install flask
