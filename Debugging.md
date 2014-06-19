@@ -42,3 +42,19 @@ If you got here and it's still not working, you have probably found a bug and sh
 ## Admin interface gives 500 on image upload
 
 The permissions on your media dir are probably wrong. They need to be accessible to the user that your web server is running as (or your WSGI server).
+
+## Debugging 500 errors
+
+Because flask is, uhm, 'limited', to put it charitably, you need to start up the part of osmo (admin or client) in debug mode to see what is failing.
+
+For the admin
+
+    . /srv/osmo/venv/bin/activate
+    CONFIG_FILE=/srv/osmo/local_config/dev.json python admin.py
+
+For the client
+
+    . /srv/osmo/venv/bin/activate
+    CONFIG_FILE=/srv/osmo/local_config/dev.json python client.py
+
+Then go to http://127.0.0.1:port (check your dev.json) and go to the page that is failing, and flask will be kind enough to show you where it blows up, exactly. Why it can't log the backtrace in a log file while running in production mode is completely beyond me.
