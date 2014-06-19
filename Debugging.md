@@ -50,11 +50,13 @@ Because flask is, uhm, 'limited', to put it charitably, you need to start up the
 For the admin
 
     . /srv/osmo/venv/bin/activate
+    cd /srv/osmo/code/osmo
     CONFIG_FILE=/srv/osmo/local_config/dev.json python admin.py
 
 For the client
 
     . /srv/osmo/venv/bin/activate
+    cd /srv/osmo/code/osmo
     CONFIG_FILE=/srv/osmo/local_config/dev.json python client.py
 
 Then go to http://127.0.0.1:port (check your dev.json) and go to the page that is failing, and flask will be kind enough to show you where it blows up, exactly. Why it can't log the backtrace in a log file while running in production mode is completely beyond me.
