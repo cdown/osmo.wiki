@@ -7,7 +7,7 @@ Client setup for kiosk mode:
 * use an .xinitrc script like this one (must be executable!):
 
 <pre>
-while ! wget -q client.osmo.caux.iofc.org; do
+while ! wget -q client.osmo.your.domain; do
     sleep 5
 done
 
